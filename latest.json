@@ -1,1 +1,29 @@
-{"tag_name":"v3.4.0","assets":[]}
+{
+  "tag_name": "v3.5.0",
+  "assets": [
+    {
+      "name": "Tempo-3.5.0-macOS-arm64.zip",
+      "browser_download_url": "https://tempo-focus.github.io/downloads/Tempo-3.5.0-macOS-arm64.zip"
+    },
+    {
+      "name": "Tempo-3.5.0-macOS-arm64.zip.sig",
+      "browser_download_url": "https://tempo-focus.github.io/downloads/Tempo-3.5.0-macOS-arm64.zip.sig"
+    },
+    {
+      "name": "Tempo-Setup-3.5.0-x64.exe",
+      "browser_download_url": "https://tempo-focus.github.io/downloads/Tempo-Setup-3.5.0-x64.exe"
+    },
+    {
+      "name": "Tempo-Setup-3.5.0-x64.exe.sig",
+      "browser_download_url": "https://tempo-focus.github.io/downloads/Tempo-Setup-3.5.0-x64.exe.sig"
+    },
+    {
+      "name": "Tempo-3.5.0.dmg",
+      "browser_download_url": "https://tempo-focus.github.io/downloads/Tempo-3.5.0.dmg"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "browser_download_url": "https://tempo-focus.github.io/downloads/SHA256SUMS.txt"
+    }
+  ]
+}

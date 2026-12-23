@@ -51,3 +51,15 @@ section img{margin-top:20px}
 footer{font-size:12px}
 }
 @media(max-width:520px){h1{max-width:340px;margin:14px auto;font-size:52px}button{padding:10px 14px}}
+.mono{--paper:#fff;background:var(--paper);color:var(--ink)}
+.mono.dark{--paper:#000}
+.mono :is(header,.themes,.buttons a+a,.hint){background:var(--paper);color:var(--ink)}
+.mono :is(.themes,.buttons a+a){border:1px solid currentColor}
+.mono :is(.buttons a:first-child,button[aria-pressed=true]){background:var(--ink);color:var(--paper)}
+.mono main p{color:inherit}
+.mono :is(details,footer){border-color:#8887}
+@media(max-width:590px){
+ .themes{width:min(94%,330px);flex-wrap:wrap;justify-content:center;bottom:2%;border-radius:24px}
+ .themes button{padding:8px 11px;font-size:14px}
+ .hero{top:42%}
+}
