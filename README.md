@@ -1,2 +1,3 @@
-# tempoapp
-Сайт Tempo — помодоро-таймер для macOS и Windows · https://otherryzhkov-lang.github.io/tempoapp/
+# Tempo
+
+[tempo-focus.github.io](https://tempo-focus.github.io/) — сайт помодоро-таймера Tempo для macOS и Windows.
